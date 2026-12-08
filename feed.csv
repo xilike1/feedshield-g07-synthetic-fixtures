@@ -1,0 +1,2 @@
+id,item_group_id,title,description,link,image_link,availability,price,condition,brand,gtin
+g07-synthetic-001,g07-synthetic-group,Synthetic blue shirt revision A,Synthetic test item only,https://example.com/g07-shirt,https://example.com/g07-shirt.jpg,in_stock,20.00 USD,new,FeedShield Synthetic,4006381333931
